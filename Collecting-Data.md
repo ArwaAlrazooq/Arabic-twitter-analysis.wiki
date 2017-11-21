@@ -24,6 +24,7 @@ The API Key is important to intiate a call to twitter application in order to ge
 
 ## _Or Collect through [Netlytic](https://netlytic.org/)._ 
 
+![](https://i.imgur.com/mvXkkg9.gif)
 1. You need to link your Twitter account to the Netlytic account. 
 2. After linking head to the New Dataset Tab.
 3. Write your Dataset Name and what you would like to collect then click import. You can look at the [advanced search](https://twitter.com/search-advanced) in Twitter, and use the search query in Netlytic.
