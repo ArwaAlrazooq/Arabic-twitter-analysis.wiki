@@ -15,7 +15,7 @@
 ![](https://experienceweka.files.wordpress.com/2016/05/arff-generic.png?w=700)
 
 ## <div dir="rtl"> CSV </div> 
-<div dir="rtl"> ان كان لديك ملف بصيغه CSV فانه بامكانك ادخاله مباشره للبرنامج او بتحويله الى صيغه Arff. الموقع التالي يوفر خدمه التحويل </div> 
+<div dir="rtl"> ان كان لديك ملف بصيغه CSV فانه بامكانك تحويله الى صيغه Arff. الموقع التالي يوفر خدمه التحويل </div> 
 
 [CSV2ARFF](http://ikuz.eu/csv2arff/)
 
