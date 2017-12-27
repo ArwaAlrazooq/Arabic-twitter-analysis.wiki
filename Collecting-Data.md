@@ -1,17 +1,24 @@
-## _You can use this method if you want to get and analyze the data in your application (Real Time)._ 
-* ## Creating a Twitter app
+<div dir="rtl"> 
+فيه هذا الخطوة يتطلب منك جمع البيانات من المصدر الذي تريده و تذكر أن العبرة ليست بكثرة البيانات انما بجودتها ونقصد بالجودة في بيانات تويتر هي أن تكون بيانات تم التغريد بها من قبل مستخدمين حقيقين. من المهم معرفة أن تويتر يسمح لك بالحصول على التغريدات بشكل مجاني إذا لم يمض على تاريخ التغريد بها أكثر من أسبوع " سبع أيام فقط" لذلك ينبغي عليك السرعة في سحب البيانات قبل أن يتم منع الوصول إليها. لديك خيار آخر وهو الدفع مقابل الحصول على البيانات ولكن قد تكون هذه العملية مكلفة  </div>
+
+
+# <div dir="rtl">  طرق و اداوت يمكنك من خلالها سحب البيانات من تويتر</div>
+## <div dir="rtl">اذا اردت تحليل البيانات بشكل ادق ومفصل استخدم هذه الطريقه</div>
+## <div dir="rtl"> - انشاء تطبيق داخل تويتر</div>
 
 ![](https://i.imgur.com/E5TDH9L.gif)
 
-1. If you don't have a Twitter account, register from here -> https://twitter.com/signup
-2. Then head to the Twitter Devolopers apps -> https://apps.twitter.com/
-3. Click the **Create New App** button 
-4. Fill the application details, if don't have a website you can type " https://www.domain.com "
-5. Click the checkbox **" Yes, I have read and agree to the Twitter Developer Agreement "** 
+<div dir="rtl"> 1. ان لم يكن لديك حساب في تويتر، سجل هنا -> https://twitter.com/signup </div>
+<br>
+<div dir="rtl"> 2. اتجه الى  https://apps.twitter.com -< Twitter Devolopers apps  </div>
+<br>
+<div dir="rtl"> 3. اضغط على خيار Create New App </div> 
+<br>
+<div dir="rtl"> 4.  اكمل البيانات المطلوبه, ان لم يكن لديك موقع يمكنك كتابه https://www.domain.com وتغييره لاحقا   </div> 
+<br>
+<div dir="rtl"> لقد تم ان شاء تطبيقك الخاص! </div> 
 
-Your application has been created ! 
-
-* ## Getting the API-Key
+## <div dir="rtl"> - الحصول على مفتاح API </div>
 
 ![](https://i.imgur.com/G27eU2m.gif)
 
