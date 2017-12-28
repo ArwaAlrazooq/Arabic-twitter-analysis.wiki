@@ -1,6 +1,8 @@
-<div dir="rtl"> عملية تحليل البيانات تختلف باختلاف طبيعه البحث. ماسنذكره هنا هو باستخدام علم تعلم الآلة "Machine Learning"</div> 
+<div dir="rtl"> عملية تحليل البيانات تختلف باختلاف طبيعه البحث. ماسنذكره هنا هو باستخدام علم تعلم الآلة "Machine Learning" و التحليل بالاعتماد على القاموس "Lexicon Based Approach" و نظام الهجين "Hybrid Approach"</div> 
 
-# <div dir="rtl"> Weka </div> [Weka](https://www.cs.waikato.ac.nz/ml/weka/)
+# <div dir="rtl"> Machine Learning </div> 
+
+# [Weka](https://www.cs.waikato.ac.nz/ml/weka/)
 <div dir="rtl"> "عبارة عن حزمة برمجية مفتوحة المصدر تحتوي على مجموعة من الخوارزميات التي تساعد على تحليل واستخراج البيانات (Data mining) [1]" .</div> 
 <br>
 
@@ -29,7 +31,7 @@
 
 # <div dir="rtl"> التعرف على البرنامج </div> 
 <br>
-<div dir="rtl"> في هذا القسم سنتعرف على بعض اجزاء البرنامج المهمه مثل Filter / Classification / Result </div> 
+<div dir="rtl"> في هذا القسم سنتعرف على بعض اجزاء البرنامج المهمه مثل Filter / Classification </div> 
 <br>
 
 # <div dir="rtl"> Filter </div> 
@@ -39,6 +41,7 @@
 ![](https://i.imgur.com/YTUc7ZX.png)
 
 # <div dir="rtl">  Classification </div> 
+<br>
 
 ![](https://i.imgur.com/wF6Zwwj.png)
 
@@ -50,8 +53,21 @@
 <br>
 <div dir="rtl"> 4. هنا سيتم عرض نتائج المصنف، يوجد العديد من المصطلحات والاختصارات لفهمها اتجه الى المقاله [4]    </div> 
 <br>
+<div dir="rtl"> 3. لبدء عمليه التحليل   </div> 
+<br>
+
+# <div dir="rtl">  Predictions </div> 
+<br>
+
+<div dir="rtl"> يمكن القيام بعمليه التنبؤ عندما يكون لديك بيانات لا تعلم ماهي نتيجتها وتود من الاله اكتشافها. على سبيل المثال ادخال عباره وتود اكتشاف اذا ماهي ايجابيه او سلبيه.   </div> 
+
+<div dir="rtl"> لبناء الموديل والذي سيتم من خلاله عمليه التنبؤ ، اتبع الروابط لتعلم الطريقه [5] [6] </div> 
+<br>
+<br>
 
 [1] ARFF File Simplified in Arabic​: https://units.imamu.edu.sa/rcentres/en/asa/Pages/arff-file.aspx <br> 
 [2] WEKA Filters: https://ethraarab.wordpress.com/2015/05/04/weka-filters/ <br> 
 [3] WEKA Test Options: https://ethraarab.wordpress.com/2015/05/06/evaluating/<br> 
 [4] WEKA Result: https://ethraarab.wordpress.com/2015/05/06/classifier-accuracy/<br> 
+[5] https://www.youtube.com/watch?v=jSZ9jQy1sfE&t=432s <br>
+[6] https://www.youtube.com/watch?v=zlVJ2_N_Olo
