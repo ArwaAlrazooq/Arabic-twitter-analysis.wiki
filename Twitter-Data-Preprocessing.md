@@ -10,7 +10,7 @@
 ![](https://i.imgur.com/FOZvmTI.png)
 
 ## <div dir="rtl"> باستخدام ادوات جاهزه </div> 
-## [Madamira](https://camel.abudhabi.nyu.edu/madamira/)
+
 
 ## <div dir="rtl"> Excel </div> 
 <div dir="rtl"> 
